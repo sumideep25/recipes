@@ -1,6 +1,8 @@
+
 # Guacamole 
 ## Ingradients
 * avocado
--* lemon 
-+* salt 
+* lemon 
+* salt 
+# Ingradients 
 ## Instructions 
